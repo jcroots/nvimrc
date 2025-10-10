@@ -1,0 +1,3 @@
+# nvimrc
+
+Neovim runtime configuration.
